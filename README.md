@@ -1,3 +1,12 @@
+> **⚠️ Moved:** This action has migrated to **[linuxfoundation/artwork-template](https://github.com/linuxfoundation/artwork-template)**. This repository is archived and will no longer receive updates.
+>
+> ### How to Migrate
+> Update your workflow YAML file:
+> ```diff
+> - uses: jmertic/artwork-template@d833538051aac90aca9475b748429ff89c5fd4ff # 20261204
+> + uses: linuxfoundation/artwork-template@9548de79afd21151975a01a2ee2909cdc0b8a51b # 20261204
+> ```
+
 # Artwork Repository Template
 
 [![License](https://img.shields.io/github/license/jmertic/artwork-template)](LICENSE)
